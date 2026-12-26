@@ -1,0 +1,10 @@
+langgraph
+streamlit
+groq
+google-genai
+pandas
+pdfplumber
+requests
+python-dotenv
+medmnist
+scikit-learn
